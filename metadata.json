@@ -1,0 +1,6 @@
+{
+  "name": "VALI SALON",
+  "description": "Luxury, modern, and responsive website for VALI SALON, a premium beauty and wellness salon. High-end aesthetic with gold accents, detailed services menu, pricing brochure, testimonial slider, custom gallery light-box, and a comprehensive booking manager.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
